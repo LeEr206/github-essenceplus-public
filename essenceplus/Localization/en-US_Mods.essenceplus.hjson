@@ -1,0 +1,51 @@
+Items: {
+	SpearEssence: {
+		DisplayName: Spear Essence
+		Tooltip:
+			'''
+			10% increased Spear damage
+			4% increased Spear critical strike chance
+			'So close to perfection'
+			'''
+	}
+
+	FlailEssence: {
+		DisplayName: Flail Essence
+		Tooltip:
+			'''
+			10% increased Flail damage
+			4% increased Flail critical strike chance
+			'So close to perfection'
+			'''
+	}
+
+	BoomerangEssence: {
+		DisplayName: Boomerang Essence
+		Tooltip:
+			'''
+			5% increased Boomerang damage
+			4% increased Boomerang critical strike chance
+			Makes all Boomerangs bounce off of tiles
+			'Still a good way to go'
+			'''
+	}
+
+	ShortswordEssence: {
+		DisplayName: Shortsword Essence
+		Tooltip:
+			'''
+			5% increased Shortsword damage
+			4% increased Shortsword critical strike chance
+			'Still a good way to go'
+			'''
+	}
+}
+
+DamageClasses: {
+	SpearDamageClass.DisplayName: Spear Damage Class
+	FlailDamageClass.DisplayName: Flail Damage Class
+	BoomerangDamageClass.DisplayName: Boomerang Damage Class
+	ShortswordDamageClass.DisplayName: Shortsword Damage Class
+}
+
+Projectiles.ShortswordSlash.DisplayName: Shortsword Slash
